@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bmi Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="heading">BMI Calculator</div>
+        <div class="details">
+            <div class="info-wrapper">
+                <div class="info">Gender</div>
+                <div class="gender-wrap">
+                    <div class="wrap">
+                        <input type="radio" name="gender" id="male">
+                        <label for="male">Male</label>
+                    </div>
+                    <div class="wrap">
+                        <input type="radio" name="gender" id="female">
+                        <label for="female">Female</label>
+                    </div>
+                </div>
+            </div>
+            <div class="info-wrapper">
+                <div class="info">Age</div>
+                <input type="number" id="age">
+            </div>
+            <div class="info-wrapper">
+                <div class="info">Height</div>
+                <input type="number" id="height">
+                <div class="unit-wrapper">
+                    <div class="unit feet">
+                        feet
+                    </div>
+                    <div class="unit cm">
+                        cm
+                    </div>
+                </div>
+            </div>
+            <div class="info-wrapper">
+                <div class="info">Weight</div>
+                <input type="number" id="weight">
+                <div class="unit-wrapper">
+                    <div class="unit kg">
+                        KG
+                    </div>
+                    <div class="unit lbs">
+                        lbs
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="calculateBtn">Calculate BMI</button>
+        <button id="resetBtn">Reset</button>
+        <div class="result">
+            <p id="bmiValue"></p>
+            <p id="bmiCategory"></p>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
